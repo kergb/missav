@@ -1,5 +1,5 @@
 # missav
-(?i)^https:\/\/missav\.(?:ai|fans|ws)\/pop\?url=https%3A%2F%2Ftsyndicate\.com(?:%2F|$) url reject
+^https:\/\/missav\.(?:ai|fans|ws)\/pop\?url=https%3A%2F%2Ftsyndicate\.com(?:%2F|$) url reject
 ^https://creative.live.missav.ws.com/widgets/spot/lib.js url reject
 ^https:\/\/missav\.(?:fans|live|ai|ws)\/(?!(build|fonts|img|js|api|cdn-cgi)\/). url script-response-body https://raw.githubusercontent.com/kergb/QuantumultX/refs/heads/main/webpage.js
 hostname = missav.live, missav.ai, missav.ws
